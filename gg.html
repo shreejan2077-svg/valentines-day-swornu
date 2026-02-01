@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Love ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #ffdde1;
+      background: linear-gradient(135deg, #ffdde1 0%, #ee9ca7 100%);
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .page {
+      display: none;
+      height: 100vh;
+      width: 100vw;
+      padding: 30px;
+      box-sizing: border-box;
+      text-align: center;
+      animation: fadeIn 1s;
+    }
+
+    .active {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 22px;
+      background: #e63950;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: #cc2e46;
+    }
+
+    img {
+      width: 85%;
+      max-width: 350px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #e63950;
+      font-size: 2.2rem;
+    }
+
+    p {
+      color: #333;
+      font-size: 1.3rem;
+      max-width: 350px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <div class="page active" id="page1">
+    <img src="boom.png" alt="Us">
+    <h1>Hi My Love ❤️</h1>
+    <p>Before you go on… I just want you to know this card was made with love, for you, and only you.</p>
+    <button class="btn" onclick="nextPage(2)">Tap me 😘</button>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page" id="page2">
+    <h1>You Mean Everything to Me 💕</h1>
+    <p>Every moment with you feels like a warm hug on a cold day. You are my peace, my joy, my favorite person.</p>
+    <button class="btn" onclick="nextPage(3)">Tap again 😍</button>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="page" id="page3">
+    <h1>Happy Valentine’s Day ❤️</h1>
+    <p>Thank you for being mine. I love you more than words can ever explain. Forever yours.</p>
+    <button class="btn" onclick="nextPage(1)">Go back 💋</button>
+  </div>
+
+  <script>
+    function nextPage(num) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById('page' + num).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
